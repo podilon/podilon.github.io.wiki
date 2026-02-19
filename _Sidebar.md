@@ -1,4 +1,0 @@
-- [Home](Home)
-- [Arquitetura](Arquitetura)
-- [Como contribuir](Como-contribuir)
-- [Glossário](Glossario)
